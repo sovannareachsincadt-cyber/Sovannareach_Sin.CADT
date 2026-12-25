@@ -20,5 +20,5 @@ Currently, I am a university student at Cambodia Academy of Digital Technology m
 - NotebookLM
 
 ## Contact
-Phone number: 012345678
-Email: Digital_Literacy@Labwork
+- Phone number: 012345678
+- Email: Digital_Literacy@Labwork
