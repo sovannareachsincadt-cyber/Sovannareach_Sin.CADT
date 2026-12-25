@@ -1,6 +1,6 @@
 # Sovannareach_Sin.CADT
 
-# My Digital Literacy &AI Portfolio
+# My Digital Literacy & AI Portfolio
 
 ## About me
 My name is Sin Sovannreach
