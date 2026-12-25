@@ -7,11 +7,11 @@ My name is Sin Sovannreach
 Currently, I am a university student at Cambodia Academy of Digital Technology majoring in software engineering.
 
 ## What I learned
-- Reasons why you should never fully trust AI answers without checking the source properly.
-- How to write a good prompt to give to AI chatbots like ChatGPT, Gemini, Claude AI.
-- How to find the source for writing a research paper.
-- How to write a proper research paper by giving credit to the author.
-- AI Tools to use when doing research.
+- Checking AI answers: why you should never fully trust an AI answer without properly checking its source.
+- Writing prompts: how to write a good prompt for AI chatbots such as ChatGPT, Gemini and Claude.
+- Finding sources: how to find sources for a research paper.
+- Academic writing: how to write a proper research paper that gives credit to the original authors.
+- AI for research: which AI tools to use when doing research.
 
 ## Tools I used
 - Claude AI
